@@ -59,7 +59,7 @@ Secrets live in `~/.jarvis/`, never inside skills. The skills tell the agent *ho
 
 ## Follow the Build
 
-New skills get announced on Telegram: **[t.me/kogacyber](https://t.me/kogacyber)**
+New skills get announced on Telegram: **[t.me/aibeklab](https://t.me/aibeklab)**
 
 If this saved you setup time — ⭐ star the repo so you can find it again.
 
